@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff5f8" />
+      <stop offset="100%" stop-color="#ffccd5" />
+    </linearGradient>
+    <linearGradient id="nailGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="40%" stop-color="#ffb3c6" />
+      <stop offset="100%" stop-color="#ff758c" />
+    </linearGradient>
+    <filter id="dropShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#a34760" flood-opacity="0.2" />
+    </filter>
+  </defs>
+
+  <!-- Fundo do App Icon -->
+  <rect width="512" height="512" rx="115" fill="url(#bgGradient)" />
+
+  <!-- Unha Estilizada Profissional -->
+  <g filter="url(#dropShadow)">
+    <path d="M 256 110 C 200 110, 175 170, 175 250 L 175 320 C 175 375, 215 400, 256 400 C 297 400, 337 375, 337 320 L 337 250 C 337 170, 312 110, 256 110 Z" fill="url(#nailGradient)" />
+    <!-- Brilho Interno (Glossy) -->
+    <ellipse cx="256" cy="170" rx="30" ry="12" fill="#ffffff" opacity="0.65" />
+  </g>
+</svg>

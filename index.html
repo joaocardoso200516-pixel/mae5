@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#ffc8dd">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Elina Vitória">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon.svg">
+    <link rel="icon" type="image/svg+xml" href="icon.svg">
+    <title>Elina Vitória — Salão de Beleza</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background: linear-gradient(180deg, #fff0f6, #ffdeea); min-height: 100vh; padding: 20px; }
+        .container { max-width: 420px; margin: 0 auto; }
+        header { text-align: center; padding: 20px 15px; }
+        .icon-wrap { width: 120px; height: 120px; margin: 0 auto 15px; border-radius: 28px; background: #ffc8dd; padding: 12px; box-shadow: 0 6px 16px rgba(219, 84, 144, 0.25); }
+        .icon-wrap svg { width: 100%; height: 100%; }
+        h1 { color: #b83b8c; font-size: 25px; margin-bottom: 5px; }
+        p.sub { color: #915c83; font-size: 15px; }
+
+        .install-box { margin: 18px 0; }
+        .btn-install { 
+            width: 100%; padding: 16px; border: none; border-radius: 16px;
+            background: linear-gradient(135deg, #e85fb4, #b83b8c); 
+            color: #fff; font-size: 18px; font-weight: bold; cursor: pointer;
+            box-shadow: 0 6px 18px rgba(184, 59, 140, 0.35);
+        }
+        .btn-install:active { transform: scale(0.97); }
+        .hidden { display: none !important; }
+
+        .card { background: #fff; border-radius: 22px; padding: 24px; margin-bottom: 18px; box-shadow: 0 6px 20px rgba(184, 59, 140, 0.12); }
+        .card h2 { color: #b83b8c; font-size: 18px; margin-bottom: 16px; }
+        .service-box { background: linear-gradient(135deg, #fff0f8, #ffe6f2); border-radius: 14px; padding: 16px; margin-bottom: 20px; border-left: 5px solid #e85fb4; }
+        .service-box strong { color: #992e7a; font-size: 17px; display: block; margin-bottom: 6px; }
+        .service-box span { color: #704060; font-size: 14px; }
+        label { display: block; margin: 15px 0 7px; color: #5a3050; font-weight: 500; font-size: 15px; }
+        input { width: 100%; padding: 13px 15px; border: 2px solid #f6d8ec; border-radius: 12px; font-size: 16px; outline: none; transition: 0.3s; }
+        input:focus { border-color: #e85fb4; box-shadow: 0 0 0 4px rgba(232, 95, 180, 0.15); }
+        button { width: 100%; padding: 15px; border: none; border-radius: 14px; font-size: 17px; font-weight: 600; cursor: pointer; transition: 0.3s; }
+        .btn-primary { background: linear-gradient(135deg, #e85fb4, #b83b8c); color: #fff; margin-top: 12px; }
+        .btn-wpp { background: #25d366; color: #fff; margin-top: 14px; display: none; }
+        .btn-wpp.show { display: block; }
+        .success { text-align: center; padding: 14px; color: #2b8a3e; font-weight: 500; display: none; }
+        .success.show { display: block; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="icon-wrap">
+            <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="fundo" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ffd6e0"/>
+                        <stop offset="100%" stop-color="#ffb6c9"/>
+                    </linearGradient>
+                    <linearGradient id="unha" x1="30%" y1="0%" x2="70%" y2="100%">
+                        <stop offset="0%" stop-color="#ffd9e2"/>
+                        <stop offset="35%" stop-color="#ffb6c9"/>
+                        <stop offset="100%" stop-color="#ff9eb8"/>
+                    </linearGradient>
+                    <linearGradient id="brilho" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+                        <stop offset="50%" stop-color="#fff8fa" stop-opacity="0.4"/>
+                        <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+                    </linearGradient>
+                    <radialGradient id="glitter" cx="40%" cy="30%">
+                        <stop offset="0%" stop-color="#fff" stop-opacity="0.7"/>
+                        <stop offset="100%" stop-color="#fff5f8" stop-opacity="0"/>
+                    </radialGradient>
+                </defs>
+                <rect x="60" y="60" width="392" height="392" rx="80" fill="url(#fundo)"/>
+                <ellipse cx="256" cy="220" rx="100" ry="160" fill="url(#unha)" stroke="#f8a8c0" stroke-width="2"/>
+                <ellipse cx="220" cy="160" rx="40" ry="90" fill="url(#brilho)" opacity="0.85"/>
+                <ellipse cx="270" cy="200" rx="15" ry="40" fill="url(#glitter)" opacity="0.6"/>
+                <ellipse cx="235" cy="260" rx="8" ry="25" fill="#fff" opacity="0.4"/>
+                <ellipse cx="280" cy="280" rx="6" ry="18" fill="#fff" opacity="0.35"/>
+                <ellipse cx="245" cy="300" rx="5" ry="14" fill="#fff" opacity="0.3"/>
+                <text x="256" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="500" fill="#993366">Elina Vitória</text>
+            </svg>
+        </div>
+        <h1>Elina Vitória</h1>
+        <p class="sub">Salão de Beleza — Agende seu horário 💅</p>
+    </header>
+
+    <div class="install-box" id="installBox">
+        <button class="btn-install" id="installBtn">📲 INSTALAR APLICATIVO</button>
+    </div>
+
+    <div class="card">
+        <h2>💅 Serviço</h2>
+        <div class="service-box">
+            <strong>Manicure e Pedicure</strong>
+            <span>Cuidados completos com as MÃOS e os PÉS</span>
+        </div>
+
+        <label for="nome">Seu Nome Completo</label>
+        <input type="text" id="nome" placeholder="Digite seu nome..." required>
+
+        <label for="data">Data do Atendimento</label>
+        <input type="date" id="data" required>
+
+        <label for="horario">Horário</label>
+        <input type="time" id="horario" required>
+
+        <button class="btn-primary" id="agendarBtn">✅ Confirmar Agendamento</button>
+        <div class="success" id="sucesso">✅ Salvo! Envie pelo WhatsApp abaixo 👇</div>
+        <button class="btn-wpp" id="wppBtn">📤 Enviar para Elina Vitória</button>
+    </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js"></script>
+<script>
+const firebaseConfig = {
+  apiKey: "AIzaSyAl3aKhXjAuME_gcDld3Tbu8ru2slUeS0o",
+  authDomain: "fluxo-tech2005.firebaseapp.com",
+  databaseURL: "https://fluxo-tech2005-default-rtdb.firebaseio.com",
+  projectId: "fluxo-tech2005",
+  storageBucket: "fluxo-tech2005.firebasestorage.app",
+  messagingSenderId: "789289943112",
+  appId: "1:789289943112:web:912d08f32b48d3c24e987d"
+};
+
+firebase.initializeApp(firebaseConfig);
+const db = firebase.database();
+let dadosAgendamento = {};
+
+document.getElementById('agendarBtn').addEventListener('click', () => {
+    const nome = document.getElementById('nome').value.trim();
+    const data = document.getElementById('data').value;
+    const horario = document.getElementById('horario').value;
+    if(!nome || !data || !horario) { alert('⚠️ Preencha todos os campos!'); return; }
+    dadosAgendamento = { nome, data, horario, servico: 'Manicure e Pedicure' };
+    db.ref('agendamentos').push(dadosAgendamento)
+    .then(() => {
+        document.getElementById('sucesso').classList.add('show');
+        document.getElementById('wppBtn').classList.add('show');
+    });
+});
+
+document.getElementById('wppBtn').addEventListener('click', () => {
+    const texto = encodeURIComponent(
+        `💅 NOVO AGENDAMENTO — Elina Vitória\n\nServiço: Manicure e Pedicure\nNome: ${dadosAgendamento.nome}\nData: ${dadosAgendamento.data}\nHorário: ${dadosAgendamento.horario}`
+    );
+    window.open(`https://wa.me/556796012955?text=${texto}`, '_blank');
+});
+
+let deferredPrompt;
+const installBox = document.getElementById('installBox');
+
+window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    installBox.classList.remove('hidden');
+});
+
+document.getElementById('installBtn').addEventListener('click', async () => {
+    if(deferredPrompt) {
+        deferredPrompt.prompt();
+        const { outcome } = await deferredPrompt.userChoice;
+        if(outcome === 'accepted') installBox.classList.add('hidden');
+        deferredPrompt = null;
+    }
+});
+
+if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js');
+    });
+}
+</script>
+</body>
+</html>
